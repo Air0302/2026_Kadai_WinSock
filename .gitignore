@@ -1,0 +1,20 @@
+# Visual Studio GitIgnore
+.vs/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.db
+*.ipch
+*.obj
+*.exe
+*.log
+*.tlog
+*.recipe
+*.ilk
+*.pdb
+*.sdf
+*.opensdf
+*.VC.db
+Backup*/
+UpgradeLog.htm
